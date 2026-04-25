@@ -1,0 +1,6 @@
+{
+  "name": "Warehouse Control System",
+  "description": "Система управления складом с историей изменений и ролевой моделью доступа.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

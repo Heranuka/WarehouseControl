@@ -1,0 +1,15 @@
+env: development
+
+http:
+  port: ":8080"
+  read_timeout: 10s
+  write_timeout: 10s
+  idle_timeout: 60s
+  shutdown_timeout: 8s
+
+logging:
+  level: info
+
+auth:
+  access_token_ttl: 15m
+  refresh_token_ttl: 24h

@@ -21,9 +21,7 @@ WORKDIR /app
 
 # Копируем бинарник из builder-этапа
 COPY --from=builder /app/main .
-
-# Копируем папку с шаблонами
-COPY --from=builder /app/templates ./templates
+COPY --from=builder /app/web ./web
 
 # Запуск приложения
 CMD ["./main"]
